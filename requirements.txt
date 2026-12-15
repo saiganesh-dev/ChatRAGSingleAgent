@@ -1,0 +1,25 @@
+# Frontend
+streamlit
+
+# LangChain ecosystem
+langchain
+langchain-core
+langchain-classic
+langgraph
+langsmith
+
+# LLM integrations
+langchain-openai
+openai
+
+# Web search
+langchain-tavily
+tavily-python
+
+# Environment variables
+python-dotenv
+
+# Data validation and HTTP requests
+pydantic
+requests
+httpx
